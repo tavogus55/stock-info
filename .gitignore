@@ -1,0 +1,56 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Python: bytecode y caches
+__pycache__/
+*.py[cod]
+*$py.class
+.python-version
+
+# Pruebas, cobertura y analizadores
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Paquetes y builds
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+wheels/
+
+# IDEs y editores
+.idea/
+.vscode/
+*.iml
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# Variables locales y secretos
+.env
+.env.*
+!.env.example
+
+# Logs y archivos temporales
+*.log
+*.tmp
+*.temp
+.cache/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
